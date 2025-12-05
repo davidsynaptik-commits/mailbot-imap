@@ -1,0 +1,14 @@
+{
+  "name": "mailbot-imap",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "imapflow": "^1.0.141",
+    "dotenv": "^16.0.3"
+  }
+}
